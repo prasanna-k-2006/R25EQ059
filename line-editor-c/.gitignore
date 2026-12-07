@@ -1,0 +1,6 @@
+*.exe
+*.out
+*.obj
+*.o
+test_*.txt
+notes.txt
